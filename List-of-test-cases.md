@@ -29,7 +29,7 @@
 | 27  | testAddMilkWithString()  | Test add milk with a string value    |  |
 | 28  | testSetSugar()  | Test setting a sugar with positive and negative number    |  |
 | 29  | testAddSugarWithString()  | Test add sugar with a string value    |  |
-| 30  | testEnoughIngredientsWithNotEnoughCoffee()  | Test the enoughIngredient method when there is not enough coffee    |  |
-| 31  | testEnoughIngredientsWithNotEnoughMilk()  | Test the enoughIngredient method when there is not enough milk    |  |
-| 32  | testEnoughIngredientsWithNotEnoughSugar()  | Test the enoughIngredient method when there is not enough sugar    |  |
-| 33  | testEnoughIngredientsWithNotEnoughChocolate()  | Test the enoughIngredient method when there is not enough chocolate    |  |
+| 30  | testEnoughIngredientsWithNotEnoughCoffee()  | Test the enoughIngredient() method when there is not enough coffee    |  |
+| 31  | testEnoughIngredientsWithNotEnoughMilk()  | Test the enoughIngredient() method when there is not enough milk    |  |
+| 32  | testEnoughIngredientsWithNotEnoughSugar()  | Test the enoughIngredient() method when there is not enough sugar    |  |
+| 33  | testEnoughIngredientsWithNotEnoughChocolate()  | Test the enoughIngredient() method when there is not enough chocolate    |  |
