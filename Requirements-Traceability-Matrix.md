@@ -6,4 +6,4 @@
 | 4   | Edit a Recipe     | 8,9,10    | 8. Fail <br> 9. Fail <br> 10. Fail | 
 | 5   | Add Inventory     |  11,12  | 11. Fail <br> 12. Pass | 
 | 6   | Check Inventory   | 13  | 13. Fail | 
-| 7   | Purchase Beverage | 14,15,16,17,18   | 14. Pass <br> 15. Pass <br> 16. Pass <br> 17. Fail <br> 18. Pass | 
+| 7   | Purchase Beverage | 14,15,16,17,18,19,20   | 14. Pass <br> 15. Pass <br> 16. Pass <br> 17. Fail <br> 18. Pass <br> 19. Pass <br> 20. Pass| 
