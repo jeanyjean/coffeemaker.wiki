@@ -18,3 +18,5 @@
 | 16  | testPurchaseBeverageWithNotEnoughMoney()  | Test purchasing a beverage with less than enough money      | 7 |
 | 17  | testPurchaseBeverageInventoryWithEnoughMoney()  | Test the inventory after a successful purchase     | 7 |
 | 18  | testPurchaseBeverageInventoryWithNotEnoughMoney()  | Test the inventory after an unsuccessful purchase      | 7 |
+| 19  | testPurchaseBeverageWithNullRecipe()  | Test purchasing a beverage with recipe that is null     | 7 |
+| 20  | testPurchaseBeverageWithNotEnoughIngredient()  | Test purchasing a beverage with not enough ingredient    | 7 |
