@@ -1,3 +1,4 @@
+CoffeeMaker Test Cases:
 | ID | Name | Description | Requirement ID |
 | :---| :---  | :--- | :--: |
 | 1   | testAddOneRecipe()  | Test adding one recipe to the Coffee Maker   | 2 |
@@ -20,6 +21,10 @@
 | 18  | testPurchaseBeverageInventoryWithNotEnoughMoney()  | Test the inventory after an unsuccessful purchase      | 7 |
 | 19  | testPurchaseBeverageWithNullRecipe()  | Test purchasing a beverage with recipe that is null     | 7 |
 | 20  | testPurchaseBeverageWithNotEnoughIngredient()  | Test purchasing a beverage with not enough ingredient    | 7 |
+
+Inventory Test Cases: 
+| ID | Name | Description | Requirement ID |
+| :---| :---  | :--- | :--: |
 | 21  | testSetChocolate()  | Test setting a chocolate with positive and negative number    |  |
 | 22  | testAddChocolateWithString()  | Test add chocolate with a string value   |  |
 | 23  | testAddChocolateWithNegativeNumber()  | Test add chocolate with a negative number as a value   |  |
