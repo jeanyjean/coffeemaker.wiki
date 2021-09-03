@@ -20,3 +20,16 @@
 | 18  | testPurchaseBeverageInventoryWithNotEnoughMoney()  | Test the inventory after an unsuccessful purchase      | 7 |
 | 19  | testPurchaseBeverageWithNullRecipe()  | Test purchasing a beverage with recipe that is null     | 7 |
 | 20  | testPurchaseBeverageWithNotEnoughIngredient()  | Test purchasing a beverage with not enough ingredient    | 7 |
+| 21  | testSetChocolate()  | Test setting a chocolate with positive and negative number    |  |
+| 22  | testAddChocolateWithString()  | Test add chocolate with a string value   |  |
+| 23  | testAddChocolateWithNegativeNumber()  | Test add chocolate with a negative number as a value   |  |
+| 24  | testSetCoffee()  | Test setting a coffee with positive and negative number   |  |
+| 25  | testAddCoffeeWithString()  | Test add coffee with a string value   |  |
+| 26  | testSetMilk()  | Test setting a coffee with positive and negative number    |  |
+| 27  | testAddMilkWithString()  | Test add milk with a string value    |  |
+| 28  | testSetSugar()  | Test setting a sugar with positive and negative number    |  |
+| 29  | testAddSugarWithString()  | Test add sugar with a string value    |  |
+| 30  | testEnoughIngredientsWithNotEnoughCoffee()  | Test the enoughIngredient method when there is not enough coffee    |  |
+| 31  | testEnoughIngredientsWithNotEnoughMilk()  | Test the enoughIngredient method when there is not enough milk    |  |
+| 32  | testEnoughIngredientsWithNotEnoughSugar()  | Test the enoughIngredient method when there is not enough sugar    |  |
+| 33  | testEnoughIngredientsWithNotEnoughChocolate()  | Test the enoughIngredient method when there is not enough chocolate    |  |
