@@ -38,3 +38,14 @@
 | 31  | testEnoughIngredientsWithNotEnoughMilk()  | Test the enoughIngredient() method when there is not enough milk    |  |
 | 32  | testEnoughIngredientsWithNotEnoughSugar()  | Test the enoughIngredient() method when there is not enough sugar    |  |
 | 33  | testEnoughIngredientsWithNotEnoughChocolate()  | Test the enoughIngredient() method when there is not enough chocolate    |  |
+
+## CoffeeMaker Class's Mock and Stub Test Cases:
+| ID | Name | Description | Requirement ID |
+| :---| :---  | :--- | :--: |
+| 34  | testMockPurchaseBeverageWithEnoughMoneyEnoughIngredient()  | Test purchasing a beverage with enough money and enough ingredient using mock recipebook  |  |
+| 35  | testMockPurchaseBeverageWithNotEnoughMoneyEnoughIngredient()  | Test purchasing a beverage with not enough money and enough ingredient using mock recipebook   |  |
+| 36  | testMockPurchaseBeverageWithEnoughMoneyNotEnoughIngredient()  | Test purchasing a beverage with enough money and not enough ingredient using mock recipebook   |  |
+| 37  | testMockPurchaseBeverageWithNotEnoughMoneyNotEnoughIngredient()  | Test purchasing a beverage with not enough money and not enough ingredient using mock recipebook  |  |
+| 38  | testMockPurchaseBeverageWithNullRecipe()  | Test purchasing a beverage with recipe that is null using mock recipebook  |  |
+| 39  | testMockPurchaseBeverageInventoryWithEnoughMoney()  | Test the inventory after a successful purchase using mock recipebook  |  |
+| 40  | testMockPurchaseBeverageInventoryWithNotEnoughMoney()  | Test the inventory after an unsuccessful purchase using mock recipebook   |  |
